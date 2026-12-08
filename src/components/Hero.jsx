@@ -307,7 +307,7 @@ export default function Hero({ contestData }) {
             >
               {/* Resume Button */}
               <a
-                href="/Abhijith_Kumar_Resume.pdf"
+                href="/AbhijithKumar_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 border border-white/20 px-5 py-2.5 rounded-full hover:bg-white hover:text-black transition-all duration-300 hover:scale-105 text-white text-sm font-semibold shadow-sm hover:shadow-md"
